@@ -1,0 +1,1 @@
+{"update_interval": 1000, "max_data_points": 60, "cpu_alert_threshold": 99.0, "memory_alert_threshold": 85.0}
